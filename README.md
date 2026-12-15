@@ -61,6 +61,32 @@ Cukup Python 3. Uji skrip: jalankan `python scripts/inventaris.py` dan `python s
 - Berkas yang mungkin rahasia (kata sandi, data responden) cuma disebutkan, nggak disalin ke tempat yang mau dibagikan.
 - Folder yang lagi disinkronkan cloud (OneDrive/Google Drive) sebaiknya dijeda dulu sinkronnya.
 
+## 🌍 Pakai di luar Claude Code
+
+Format skill ini (`SKILL.md` + `references/` + `scripts/`) adalah format **Agent Skills**, jadi nggak cuma jalan di Claude Code.
+
+### claude.ai dan aplikasi Claude Desktop
+
+1. Unduh repo ini: tombol **Code → Download ZIP**, atau zip folder hasil `git clone`. Pastikan di dalam zip ada satu folder yang berisi `SKILL.md`.
+2. Buka **Settings → Capabilities → Skills** (nama menunya bisa sedikit beda tergantung versi aplikasi), aktifkan eksekusi kode kalau diminta, lalu **unggah zip-nya**.
+3. Di percakapan baru, unggah berkas yang dibutuhkan, lalu ngobrol kayak biasa.
+
+❌ Kurang cocok. Skill ini butuh akses langsung ke folder di laptopmu buat inventaris dan nyalin berkas, sedangkan Claude di web cuma lihat berkas yang kamu unggah. Yang masih bisa: unggah `inventaris.csv` hasil `python scripts/inventaris.py` di laptopmu, lalu minta Claude mengusulkan struktur folder dan rencana salinnya. Penyalinannya kamu jalankan sendiri pakai `salin_rencana.py`.
+
+### ChatGPT, Gemini, dan asisten AI lain
+
+Mereka nggak membaca `SKILL.md` secara otomatis, tapi isinya tetap bisa dipakai:
+
+1. Bikin asisten khusus (Custom GPT di ChatGPT, Gem di Gemini, atau fitur serupa).
+2. Tempel isi `SKILL.md` (tanpa bagian `---` di paling atas) ke kolom instruksi.
+3. Unggah berkas di folder `references/` sebagai berkas pengetahuan.
+
+❌ Sama: pakai cara "unggah `inventaris.csv`, minta usulan struktur, jalankan `salin_rencana.py` sendiri".
+
+### Alat coding lain
+
+Beberapa alat coding berbasis AI selain Claude Code sudah mulai mendukung format `SKILL.md` yang sama. Cek dokumentasi alatmu soal letak folder skill-nya, lalu salin folder ini ke sana.
+
 ---
 
 ## 🚀 Seri astronot
