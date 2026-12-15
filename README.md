@@ -1,5 +1,7 @@
 # astronot-beresinfolder 🚀🧹
 
+> 📦 Bagian dari kumpulan [**astronot**](https://github.com/Afiq222/astronot): 5 skill Claude Code buat pejuang skripsi, TA, dan tesis.
+
 Skill [Claude Code](https://docs.claude.com/en/docs/claude-code) buat **ngeberesin folder TA/skripsi/kuliah yang berantakan tanpa ngehapus apa pun**. Yang ada di folder lama disalin ke struktur baru yang rapi, asal tiap berkas dicatat, dan folder lama dibiarkan utuh sampai kamu sendiri yakin.
 
 ## Buat apa?
@@ -90,6 +92,8 @@ Beberapa alat coding berbasis AI selain Claude Code sudah mulai mendukung format
 ---
 
 ## 🚀 Seri astronot
+
+Semua skill ada di satu tempat: [**github.com/Afiq222/astronot**](https://github.com/Afiq222/astronot).
 
 | Skill | Buat apa |
 |---|---|
